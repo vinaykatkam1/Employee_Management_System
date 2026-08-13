@@ -1,0 +1,16 @@
+target/
+frontend/node_modules/
+frontend/dist/
+.idea/
+.vscode/
+.DS_Store
+*.log
+.env
+*.class
+.classpath
+.project
+/.settings/
+/.mvn/
+/.history/
+/.cache/
+/.secret
