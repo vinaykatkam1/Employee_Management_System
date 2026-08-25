@@ -18,8 +18,9 @@ jobs:
         run: |
           npm ci
           npm run build
-      - name: Deploy to GitHub Pages (peaceiris)
-        uses: peaceiris/actions-gh-pages@v3
+      - name: Deploy to GitHub Pages (JamesIves)
+        uses: JamesIves/github-pages-deploy-action@v4
         with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./frontend/dist
+          branch: gh-pages
+          folder: frontend/dist
+          token: ${{ secrets.GITHUB_TOKEN }}
