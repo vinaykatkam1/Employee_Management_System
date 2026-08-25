@@ -8,8 +8,6 @@ COPY pom.xml pom.xml
 
 # Copy source and build
 COPY src src
-RUN chmod +x mvnw && ./mvnw -DskipTests package -q
-
-COPY target/*.jar app.jar
+RUN chmod +x mvnw && ./mvnw -DskipTests package -q && cp target/*.jar app.jar
 EXPOSE 8080
 CMD ["java","-jar","/app/app.jar"]
