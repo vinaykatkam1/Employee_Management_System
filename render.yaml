@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: employeemanagement-backend
+    env: docker
+    repo: https://github.com/vinaykatkam1/Employee_Management_System
+    branch: main
+    root: backend
+    buildCommand: ./mvnw -DskipTests package
+    startCommand: java -jar target/*.jar
+
+static_sites:
+  - name: employeemanagement-frontend
+    repo: https://github.com/vinaykatkam1/Employee_Management_System
+    branch: main
+    root: frontend
+    buildCommand: npm ci && npm run build
+    publishPath: dist
